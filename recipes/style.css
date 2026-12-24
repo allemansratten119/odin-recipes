@@ -1,0 +1,86 @@
+body{
+    background-color: rgb(247, 200, 211);
+    margin-left: 200px;
+    margin-right: 200px;
+    font-family: 'Gaegu', Courier New, Courier, monospace;
+    color: rgb(193, 96, 118);
+}
+
+/* .section{
+    color: rgb(193, 96, 118);
+    border-color: black;
+} */
+
+.title{
+    font-weight: bold;
+    text-align: center;
+}
+
+.description{
+    font-weight: lighter;
+    color: rgb(255, 247, 230);
+    text-align: center;
+    background-color: rgb(193, 96, 118);
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.image{
+    height: auto;
+    width: 300px;
+    border-radius: 20px;
+
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 25px dotted rgb(255, 247, 230);
+}
+
+@font-face {
+    font-family: "Gaegu";
+    src: url("./Gaegu/Gaegu-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+button{
+  background: rgb(255, 247, 230);
+  display: block;
+  margin: auto;
+  padding: 8px 24px;
+  border-radius: 10px;
+}
+
+.button_box{
+    text-align: center;
+    background-color: rgb(193, 96, 118);
+    color: rgb(255, 247, 230);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+
+
+
+
+
+/* 
+you dont need this btw. font face loads the font. this just makes the elment the gaegu font which is redundant
+
+.gaegu-regular {
+  font-family: "Gaegu", sans-serif;
+  src: url("./Gaegu/Gaegu-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+Notes: i dont understand when to use display:block cause if i dont use it it wont center.
+i also need to work on understanding specifcitiy more because i feel like it might fuck me up in the future
+also the bullet points stick to the left when i try to align the text to the center (some weird list thingy)
+*/
+
